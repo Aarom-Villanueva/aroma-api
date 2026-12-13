@@ -30,6 +30,9 @@ const srv = app.listen(0, async () => {
     p = await post('/api/pedidos', { correo: 'x', items: [] }); assert.equal(p.status, 400);
     p = await post('/api/perfumes/lattafa-yara/resenas', { nombre: 'Ana', calificacion: 5, comentario: 'Delicioso' }); assert.equal(p.status, 201);
     p = await post('/api/cupones/validar', { codigo: 'NOPE' }); assert.equal(p.status, 404);
+    r = await get('/api/museos'); assert.ok(Array.isArray(r) && r.length >= 10 && r[0].nombre);
+    r = await get('/api/museos?categoria=Arte'); assert.ok(r.length > 0 && r.every((m) => m.categoria === 'Arte'));
+    assert.equal((await fetch(base + '/api/museos/9999')).status, 404);
     console.log('TODAS LAS PRUEBAS OK');
   } catch (e) { console.error('FALLÓ:', e.message); process.exitCode = 1; }
   srv.close();

@@ -6,6 +6,7 @@ const path = require('path');
 
 const perfumes = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/perfumes.json'), 'utf8'));
 const contenido = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/contenido.json'), 'utf8'));
+const museos = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/museos.json'), 'utf8'));
 const resenasPorPerfume = {};   // id -> [{...}]
 const pedidos = [];             // en memoria (se reinicia al dormir el servidor)
 let contadorPedidos = 21000;
@@ -42,6 +43,7 @@ app.get('/', (req, res) => res.json({
     'GET  /api/salud', 'GET  /api/perfumes?q=&familia=&genero=&marca=&nicho=&oferta=&disponible=&ml=&min=&max=&orden=&pagina=&limite=',
     'GET  /api/perfumes/:id', 'GET  /api/perfumes/:id/similares', 'GET  /api/perfumes/:id/resenas', 'POST /api/perfumes/:id/resenas',
     'GET  /api/destacados', 'GET  /api/marcas', 'GET  /api/familias', 'GET  /api/banners', 'GET  /api/avisos', 'GET  /api/sugerencias',
+    'GET  /api/museos?categoria=&q=', 'GET  /api/museos/:id',
     'POST /api/cupones/validar', 'POST /api/pedidos', 'GET  /api/pedidos?correo=', 'GET  /api/pedidos/:id'
   ]
 }));
@@ -219,6 +221,22 @@ app.get('/api/pedidos', (req, res) => {
 app.get('/api/pedidos/:id', (req, res) => {
   const p = pedidos.find((x) => x.id === req.params.id);
   return p ? res.json(p) : error(res, 404, 'Pedido no encontrado');
+});
+
+// ---------- museos (app Museos de Lima) ----------
+// Devuelve un arreglo JSON simple: [ { id, nombre, distrito, ... } ]
+app.get('/api/museos', (req, res) => {
+  const { categoria, q } = req.query;
+  const lista = museos.filter((m) => {
+    if (categoria && norm(categoria) !== norm(m.categoria)) return false;
+    if (q && !norm(`${m.nombre} ${m.distrito} ${m.categoria}`).includes(norm(q))) return false;
+    return true;
+  });
+  res.json(lista);
+});
+app.get('/api/museos/:id', (req, res) => {
+  const m = museos.find((x) => String(x.id) === req.params.id);
+  return m ? res.json(m) : error(res, 404, 'Museo no encontrado');
 });
 
 app.use((req, res) => error(res, 404, 'Ruta no encontrada'));
