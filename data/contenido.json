@@ -1,0 +1,17 @@
+{
+  "banners": [
+    { "etiqueta": "Nueva colección", "titulo": "Ámbar &\nEspecias", "imagen": "perfume-khamrah", "familia": "Ámbar", "marca": null },
+    { "etiqueta": "Edición limitada", "titulo": "Noches de\nRoma", "imagen": "perfume-born-in-roma-intense", "familia": null, "marca": "Valentino" },
+    { "etiqueta": "El ícono", "titulo": "Le Male\nElixir", "imagen": "perfume-le-male-elixir", "familia": null, "marca": "Jean Paul Gaultier" }
+  ],
+  "avisos": [
+    { "icono": "shippingbox", "titulo": "Tu pedido AR-20931 está en reparto", "detalle": "Llega hoy entre 13:00 y 16:00.", "hace": "Hace 2 h" },
+    { "icono": "sparkles", "titulo": "Nueva colección Ámbar & Especias", "detalle": "Descubre las fragancias más cálidas de la temporada.", "hace": "Ayer" },
+    { "icono": "tag", "titulo": "Cupón AROMA10", "detalle": "10 % de descuento en tu próxima compra.", "hace": "Hace 3 días" }
+  ],
+  "sugerencias": ["Ámbar", "Ámbar oriental", "Cítricos", "Unisex", "Nicho", "50 ml"],
+  "cupones": {
+    "AROMA10": { "tipo": "porcentaje", "valor": 10, "descripcion": "10 % de descuento en tu compra" },
+    "BIENVENIDA": { "tipo": "monto", "valor": 300, "descripcion": "$300 de descuento en tu primera compra" }
+  }
+}

@@ -1,0 +1,427 @@
+[
+  {
+    "id": "valentino-born-in-roma-uomo-intense",
+    "marca": "Valentino",
+    "nombre": "Born in Roma Uomo Intense",
+    "concentracion": "Eau de Parfum",
+    "acorde": "Ámbar vainillado",
+    "familia": "Ámbar",
+    "genero": "Hombre",
+    "esNicho": false,
+    "imagen": "perfume-born-in-roma-intense",
+    "presentaciones": [
+      {
+        "ml": 30,
+        "precio": 1990.0
+      },
+      {
+        "ml": 50,
+        "precio": 2890.0
+      },
+      {
+        "ml": 100,
+        "precio": 3950.0
+      }
+    ],
+    "mlPrincipal": 50,
+    "notaSalida": "Vainilla",
+    "notaCorazon": "Lavanda",
+    "notaFondo": "Vetiver",
+    "descripcion": "La versión más intensa de la línea Born in Roma. Una vainilla oscura y envolvente que se cruza con lavanda aromática y un fondo de vetiver ahumado. Elegante de noche, magnética de cerca.",
+    "calificacion": 4.8,
+    "resenas": 126,
+    "descuento": 0,
+    "disponible": true,
+    "stock": 15,
+    "ventas": 980,
+    "esNovedad": true
+  },
+  {
+    "id": "lattafa-khamrah",
+    "marca": "Lattafa",
+    "nombre": "Khamrah",
+    "concentracion": "Eau de Parfum",
+    "acorde": "Ámbar oriental",
+    "familia": "Ámbar",
+    "genero": "Unisex",
+    "esNicho": false,
+    "imagen": "perfume-khamrah",
+    "presentaciones": [
+      {
+        "ml": 100,
+        "precio": 980.0
+      }
+    ],
+    "mlPrincipal": 100,
+    "notaSalida": "Canela",
+    "notaCorazon": "Dátil",
+    "notaFondo": "Praliné",
+    "descripcion": "Un ámbar especiado inspirado en los dulces de Oriente: canela tibia, dátiles y praliné sobre un fondo de maderas y vainilla. Gran proyección y una estela que no pasa desapercibida.",
+    "calificacion": 4.7,
+    "resenas": 342,
+    "descuento": 0,
+    "disponible": true,
+    "stock": 8,
+    "ventas": 1500,
+    "esNovedad": false
+  },
+  {
+    "id": "jean-paul-gaultier-le-male-elixir",
+    "marca": "Jean Paul Gaultier",
+    "nombre": "Le Male Elixir",
+    "concentracion": "Parfum",
+    "acorde": "Ámbar fougère",
+    "familia": "Ámbar",
+    "genero": "Hombre",
+    "esNicho": false,
+    "imagen": "perfume-le-male-elixir",
+    "presentaciones": [
+      {
+        "ml": 75,
+        "precio": 3150.0
+      },
+      {
+        "ml": 125,
+        "precio": 4290.0
+      }
+    ],
+    "mlPrincipal": 75,
+    "notaSalida": "Lavanda",
+    "notaCorazon": "Miel",
+    "notaFondo": "Tabaco",
+    "descripcion": "El clásico marinero convertido en elixir. Lavanda y menta se funden con miel, haba tonka y tabaco para un acorde ambarado, cálido y muy seductor.",
+    "calificacion": 4.9,
+    "resenas": 211,
+    "descuento": 0,
+    "disponible": true,
+    "stock": 25,
+    "ventas": 1320,
+    "esNovedad": false
+  },
+  {
+    "id": "afnan-9pm",
+    "marca": "Afnan",
+    "nombre": "9pm",
+    "concentracion": "Eau de Parfum",
+    "acorde": "Ámbar dulce",
+    "familia": "Ámbar",
+    "genero": "Hombre",
+    "esNicho": false,
+    "imagen": "perfume-9pm",
+    "presentaciones": [
+      {
+        "ml": 100,
+        "precio": 1290.0
+      }
+    ],
+    "mlPrincipal": 100,
+    "notaSalida": "Manzana",
+    "notaCorazon": "Lavanda",
+    "notaFondo": "Vainilla",
+    "descripcion": "Pensado para la noche: manzana y canela en la salida, flor de naranjo y lavanda en el corazón, y un fondo cremoso de vainilla y ámbar.",
+    "calificacion": 4.6,
+    "resenas": 98,
+    "descuento": 15,
+    "disponible": true,
+    "stock": 4,
+    "ventas": 760,
+    "esNovedad": false
+  },
+  {
+    "id": "valentino-born-in-roma-green-stravaganza",
+    "marca": "Valentino",
+    "nombre": "Born in Roma Green Stravaganza",
+    "concentracion": "Eau de Toilette",
+    "acorde": "Amaderado aromático",
+    "familia": "Amaderados",
+    "genero": "Hombre",
+    "esNicho": false,
+    "imagen": "perfume-green-stravaganza",
+    "presentaciones": [
+      {
+        "ml": 50,
+        "precio": 2590.0
+      },
+      {
+        "ml": 100,
+        "precio": 3490.0
+      }
+    ],
+    "mlPrincipal": 50,
+    "notaSalida": "Bergamota",
+    "notaCorazon": "Salvia",
+    "notaFondo": "Vetiver",
+    "descripcion": "Una edición fresca y vibrante: bergamota y salvia verde sobre un fondo de vetiver. La cara diurna de la colección Noches de Roma.",
+    "calificacion": 4.7,
+    "resenas": 64,
+    "descuento": 0,
+    "disponible": true,
+    "stock": 4,
+    "ventas": 410,
+    "esNovedad": true
+  },
+  {
+    "id": "valentino-born-in-roma-uomo",
+    "marca": "Valentino",
+    "nombre": "Born in Roma Uomo",
+    "concentracion": "Eau de Toilette",
+    "acorde": "Amaderado mineral",
+    "familia": "Amaderados",
+    "genero": "Hombre",
+    "esNicho": false,
+    "imagen": "perfume-born-in-roma-uomo",
+    "presentaciones": [
+      {
+        "ml": 50,
+        "precio": 2350.0
+      },
+      {
+        "ml": 100,
+        "precio": 3190.0
+      }
+    ],
+    "mlPrincipal": 50,
+    "notaSalida": "Sal mineral",
+    "notaCorazon": "Jengibre",
+    "notaFondo": "Vetiver",
+    "descripcion": "Notas minerales y saladas abren paso a jengibre y salvia, con un fondo amaderado de vetiver. Moderno, limpio y fácil de llevar.",
+    "calificacion": 4.6,
+    "resenas": 189,
+    "descuento": 0,
+    "disponible": true,
+    "stock": 40,
+    "ventas": 870,
+    "esNovedad": false
+  },
+  {
+    "id": "maison-francis-kurkdjian-baccarat-rouge-540",
+    "marca": "Maison Francis Kurkdjian",
+    "nombre": "Baccarat Rouge 540",
+    "concentracion": "Eau de Parfum",
+    "acorde": "Ámbar floral",
+    "familia": "Ámbar",
+    "genero": "Unisex",
+    "esNicho": true,
+    "imagen": "perfume-baccarat-rouge-540",
+    "presentaciones": [
+      {
+        "ml": 35,
+        "precio": 4650.0
+      },
+      {
+        "ml": 70,
+        "precio": 6450.0
+      }
+    ],
+    "mlPrincipal": 70,
+    "notaSalida": "Azafrán",
+    "notaCorazon": "Jazmín",
+    "notaFondo": "Ámbar gris",
+    "descripcion": "Un ícono de la perfumería de nicho: azafrán y jazmín sobre ámbar gris y cedro. Luminoso, aireado y con una estela inconfundible.",
+    "calificacion": 4.9,
+    "resenas": 412,
+    "descuento": 0,
+    "disponible": true,
+    "stock": 4,
+    "ventas": 1100,
+    "esNovedad": false
+  },
+  {
+    "id": "tom-ford-oud-wood",
+    "marca": "Tom Ford",
+    "nombre": "Oud Wood",
+    "concentracion": "Eau de Parfum",
+    "acorde": "Amaderado oriental",
+    "familia": "Amaderados",
+    "genero": "Unisex",
+    "esNicho": true,
+    "imagen": "perfume-oud-wood",
+    "presentaciones": [
+      {
+        "ml": 50,
+        "precio": 5200.0
+      },
+      {
+        "ml": 100,
+        "precio": 7450.0
+      }
+    ],
+    "mlPrincipal": 50,
+    "notaSalida": "Cardamomo",
+    "notaCorazon": "Oud",
+    "notaFondo": "Sándalo",
+    "descripcion": "Madera de oud exótica con sándalo, cardamomo y vetiver. Sofisticado, cálido y discreto.",
+    "calificacion": 4.8,
+    "resenas": 233,
+    "descuento": 0,
+    "disponible": false,
+    "stock": 0,
+    "ventas": 540,
+    "esNovedad": false
+  },
+  {
+    "id": "valentino-born-in-roma-donna-intense",
+    "marca": "Valentino",
+    "nombre": "Born in Roma Donna Intense",
+    "concentracion": "Eau de Parfum",
+    "acorde": "Floral vainillado",
+    "familia": "Gourmand",
+    "genero": "Mujer",
+    "esNicho": false,
+    "imagen": "perfume-born-in-roma-donna",
+    "presentaciones": [
+      {
+        "ml": 30,
+        "precio": 2090.0
+      },
+      {
+        "ml": 50,
+        "precio": 2990.0
+      },
+      {
+        "ml": 100,
+        "precio": 4090.0
+      }
+    ],
+    "mlPrincipal": 50,
+    "notaSalida": "Jazmín",
+    "notaCorazon": "Vainilla",
+    "notaFondo": "Maderas",
+    "descripcion": "Jazmín sambac y una vainilla bourbon intensa para un floral oscuro, sensual y muy femenino.",
+    "calificacion": 4.8,
+    "resenas": 157,
+    "descuento": 0,
+    "disponible": true,
+    "stock": 15,
+    "ventas": 690,
+    "esNovedad": true
+  },
+  {
+    "id": "lattafa-yara",
+    "marca": "Lattafa",
+    "nombre": "Yara",
+    "concentracion": "Eau de Parfum",
+    "acorde": "Gourmand frutal",
+    "familia": "Gourmand",
+    "genero": "Mujer",
+    "esNicho": false,
+    "imagen": "perfume-yara",
+    "presentaciones": [
+      {
+        "ml": 100,
+        "precio": 890.0
+      }
+    ],
+    "mlPrincipal": 100,
+    "notaSalida": "Orquídea",
+    "notaCorazon": "Vainilla",
+    "notaFondo": "Almizcle",
+    "descripcion": "Dulce, cremoso y tropical: orquídea y frutas sobre un fondo de vainilla y almizcle.",
+    "calificacion": 4.5,
+    "resenas": 301,
+    "descuento": 10,
+    "disponible": true,
+    "stock": 40,
+    "ventas": 1250,
+    "esNovedad": false
+  },
+  {
+    "id": "jean-paul-gaultier-la-belle",
+    "marca": "Jean Paul Gaultier",
+    "nombre": "La Belle",
+    "concentracion": "Eau de Parfum",
+    "acorde": "Floral ambarado",
+    "familia": "Florales",
+    "genero": "Mujer",
+    "esNicho": false,
+    "imagen": "perfume-la-belle",
+    "presentaciones": [
+      {
+        "ml": 30,
+        "precio": 1890.0
+      },
+      {
+        "ml": 50,
+        "precio": 2790.0
+      },
+      {
+        "ml": 100,
+        "precio": 3690.0
+      }
+    ],
+    "mlPrincipal": 50,
+    "notaSalida": "Pera",
+    "notaCorazon": "Flor de azahar",
+    "notaFondo": "Vainilla",
+    "descripcion": "Pera jugosa, flor de azahar y vainilla. Un floral luminoso con un fondo cálido y adictivo.",
+    "calificacion": 4.6,
+    "resenas": 118,
+    "descuento": 0,
+    "disponible": true,
+    "stock": 4,
+    "ventas": 520,
+    "esNovedad": false
+  },
+  {
+    "id": "dolce-gabbana-light-blue",
+    "marca": "Dolce & Gabbana",
+    "nombre": "Light Blue",
+    "concentracion": "Eau de Toilette",
+    "acorde": "Cítrico mediterráneo",
+    "familia": "Cítricos",
+    "genero": "Mujer",
+    "esNicho": false,
+    "imagen": "perfume-light-blue",
+    "presentaciones": [
+      {
+        "ml": 50,
+        "precio": 2190.0
+      },
+      {
+        "ml": 100,
+        "precio": 2950.0
+      }
+    ],
+    "mlPrincipal": 50,
+    "notaSalida": "Limón siciliano",
+    "notaCorazon": "Bambú",
+    "notaFondo": "Cedro",
+    "descripcion": "El verano del Mediterráneo en un frasco: limón siciliano, manzana verde y bambú sobre cedro.",
+    "calificacion": 4.4,
+    "resenas": 276,
+    "descuento": 20,
+    "disponible": true,
+    "stock": 40,
+    "ventas": 640,
+    "esNovedad": false
+  },
+  {
+    "id": "kilian-angels-share",
+    "marca": "Kilian",
+    "nombre": "Angels' Share",
+    "concentracion": "Eau de Parfum",
+    "acorde": "Especiado gourmand",
+    "familia": "Especiados",
+    "genero": "Unisex",
+    "esNicho": true,
+    "imagen": "perfume-angels-share",
+    "presentaciones": [
+      {
+        "ml": 50,
+        "precio": 7900.0
+      }
+    ],
+    "mlPrincipal": 50,
+    "notaSalida": "Coñac",
+    "notaCorazon": "Canela",
+    "notaFondo": "Haba tonka",
+    "descripcion": "Inspirado en el coñac que se evapora de los barriles: canela, haba tonka y praliné. Cálido y festivo.",
+    "calificacion": 4.7,
+    "resenas": 88,
+    "descuento": 0,
+    "disponible": true,
+    "stock": 8,
+    "ventas": 300,
+    "esNovedad": false
+  }
+]
